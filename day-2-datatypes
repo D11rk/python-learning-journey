@@ -1,0 +1,84 @@
+# Python Learning - Day 2 🐍
+
+Today, I continued learning Python by focusing on **variables, data types, arithmetic operations, and user input**.
+
+## What I Did Today
+
+### Project Setup
+
+I organised my project structure and created a new Python file for today's exercises.
+
+### Variables and Data Types
+
+I practiced creating variables using different data types, including:
+
+* Strings
+* Integers
+* Booleans
+
+I also used `type()` to check the data type of different variables.
+
+```python
+name = "John"
+age = 20
+is_student = True
+
+print(type(name))
+print(type(age))
+print(type(is_student))
+```
+
+### Comparing Lengths
+
+I practiced checking and comparing the length of different strings using the `len()` function.
+
+```python
+first_name = "John"
+last_name = "Doe"
+
+print(len(first_name))
+print(len(last_name))
+```
+
+### Arithmetic Operations
+
+I continued practicing basic arithmetic operations in Python.
+
+```python
+a = 3
+b = 4
+
+print(a + b)  # Addition
+print(a - b)  # Subtraction
+print(a * b)  # Multiplication
+print(a / b)  # Division
+```
+
+### Circle Calculations
+
+I also practiced using variables and arithmetic to calculate measurements of a circle, such as the area and circumference.
+
+```python
+radius = 10
+pi = 3.14
+
+area = pi * radius ** 2
+circumference = 2 * pi * radius
+
+print(area)
+print(circumference)
+```
+
+### User Input
+
+I used the `input()` function to collect information from the user.
+
+```python
+name = input("Enter your name: ")
+age = input("Enter your age: ")
+
+print(name)
+print(age)
+```
+
+Day 2 helped me build a stronger foundation for working with data and user interaction before moving on to more complex Python concepts.
