@@ -1,22 +1,36 @@
-# Python Learning - Day 2 🐍
+# 🐍 Python Learning — Day 2
 
-Today, I continued learning Python by focusing on **variables, data types, arithmetic operations, and user input**.
+Today I focused on **variables, data types, arithmetic operations, and user input**.
 
-## What I Did Today
+---
 
-### Project Setup
+## 📌 What I Learned
+
+* Creating and working with variables
+* Understanding different data types
+* Checking data types with `type()`
+* Comparing string lengths with `len()`
+* Performing arithmetic operations
+* Calculating the area and circumference of a circle
+* Collecting user input with `input()`
+
+---
+
+## 📁 Project Setup
 
 I organised my project structure and created a new Python file for today's exercises.
 
-### Variables and Data Types
+---
 
-I practiced creating variables using different data types, including:
+## 🔤 Variables and Data Types
 
-* Strings
-* Integers
-* Booleans
+I worked with different types of variables, including:
 
-I also used `type()` to check the data type of different variables.
+* **Strings**
+* **Integers**
+* **Booleans**
+
+I also used `type()` to check the data type of each variable.
 
 ```python
 name = "John"
@@ -28,9 +42,11 @@ print(type(age))
 print(type(is_student))
 ```
 
-### Comparing Lengths
+---
 
-I practiced checking and comparing the length of different strings using the `len()` function.
+## 📏 Comparing Lengths
+
+I used `len()` to check and compare the length of strings.
 
 ```python
 first_name = "John"
@@ -40,9 +56,11 @@ print(len(first_name))
 print(len(last_name))
 ```
 
-### Arithmetic Operations
+---
 
-I continued practicing basic arithmetic operations in Python.
+## ➕ Arithmetic Operations
+
+I practiced basic arithmetic operations.
 
 ```python
 a = 3
@@ -54,9 +72,13 @@ print(a * b)  # Multiplication
 print(a / b)  # Division
 ```
 
+---
+
+## ⭕
+
 ### Circle Calculations
 
-I also practiced using variables and arithmetic to calculate measurements of a circle, such as the area and circumference.
+I used variables and arithmetic to calculate the area and circumference of a circle.
 
 ```python
 radius = 10
@@ -69,9 +91,11 @@ print(area)
 print(circumference)
 ```
 
-### User Input
+---
 
-I used the `input()` function to collect information from the user.
+## ⌨️ User Input
+
+I used `input()` to collect information from the user.
 
 ```python
 name = input("Enter your name: ")
@@ -81,4 +105,13 @@ print(name)
 print(age)
 ```
 
-Day 2 helped me build a stronger foundation for working with data and user interaction before moving on to more complex Python concepts.
+---
+
+## ✅ Day 2 Summary
+
+Today helped me better understand how Python:
+
+* Stores data in variables
+* Uses different data types
+* Performs calculations
+* Interacts with users
